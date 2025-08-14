@@ -1,0 +1,4 @@
+** Environment Variable **
+- Kadang saat menjalankan aplikasi kita menyimpan konfigurasi menggunakan environement variable yang terdapat di sistem operasi yang kita gunakan
+- Secara default Viper tidak akan membaca data dari environment variable
+- Namu jika kita mau, kita bisa menggunkan method AutomaticEnv() untuk membaca dari environment variable

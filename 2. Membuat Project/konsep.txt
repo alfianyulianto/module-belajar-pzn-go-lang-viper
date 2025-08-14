@@ -1,0 +1,6 @@
+** Membuat Project **
+- Buat sebuah folder
+- go mod init nama_module
+
+** Menamabhkan Viper **
+- go get github.com/spf13/viper

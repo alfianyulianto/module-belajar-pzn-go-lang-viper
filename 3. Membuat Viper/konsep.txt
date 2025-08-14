@@ -1,0 +1,3 @@
+** Membuat Viper **
+- Untuk membuat viper caranya cukup mudah kita bisa menggunakan viper.New()
+- Setelah membuat viper kita bisa menentukan dimana kita akan mengambil konfigurasi

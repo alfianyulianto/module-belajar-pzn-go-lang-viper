@@ -1,0 +1,3 @@
+** YAML **
+- Selain JSON, Viper juga bisa digunakan untuk membaca file dengan format YAML
+- Cara penggunaannya sama seperti ketika menggunakan JSON

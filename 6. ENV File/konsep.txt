@@ -1,0 +1,3 @@
+** ENV File **
+- Viper juga bisa digunakan untuk membaca file dengan format Env
+- Di beberapa framework kadang banyak yang menggunakan format ini

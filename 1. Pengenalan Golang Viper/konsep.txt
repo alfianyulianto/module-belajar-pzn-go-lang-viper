@@ -1,0 +1,9 @@
+** Application Configuration **
+- Setiap kita membuat aplikasi, pasti kita tidak akan menghardcode konfigurasi aplikasi di kode program kita. Misal konfigurasi koneksi ke database atau yang sejenisnya
+- Hal ini dikarenakan, tiap tempat untuk menjalankan apliaski yang kita buat mungkin akan berbeda konfigurasi nya, misal dikomputer kita, diserver atau dikomputer orang lain
+- Artinya aplikasi yang kita buat perlu memiliki kemampuan untuk mengambil data konfigurasi dari luat aplikasi agar isi konfigurasi bisa diubah-ubah secara dinamis
+
+** Golang Viper **
+- Viper adalah salah satu library untuk golang yang populer untuk melakukan manajemen konfigurasi
+- Viper mendukung banyak jenis file konfigurasi, seperti JSON, YAML, env file, properties dan lain-lain
+- https://github.com/spf13/viper

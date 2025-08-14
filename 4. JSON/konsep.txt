@@ -1,0 +1,7 @@
+** JSON **
+- Viper bisa dignakan untuk membaca konfigurasi dari file JSON
+- Sekarang kita akan mencoba membuat file JSON lalu membaca isi konfigurasinya menggunakan Viper
+
+** Mengambil Value **
+- Untuk mengambil value yang sudah dibaca dari file yang kita tentukan, kita bisa menggunakan method GetXxx, sesuai dengan tipe datanya, misal GetString, GetInt, GetBool, dan lain-lain
+- Jika kita ingin mengakses nested object pada JSON, kita bisa menggunakan .(titik), misal : app.name, database.hosts
